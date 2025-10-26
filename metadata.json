@@ -1,0 +1,5 @@
+{
+  "name": "Generador de Machacados",
+  "description": "Sube múltiples archivos PDF, especifica rangos de páginas de cada uno y combínalos en un único documento PDF. Ideal para crear informes personalizados, guías de estudio o compilaciones de documentos.",
+  "requestFramePermissions": []
+}
